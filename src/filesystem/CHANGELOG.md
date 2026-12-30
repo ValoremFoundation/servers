@@ -1,5 +1,11 @@
 # @modelcontextprotocol/server-filesystem
 
+## 2.6.1
+
+### Patch Changes
+
+- [#6036](https://github.com/modelcontextprotocol/servers/pull/6036) [`1e12382`](https://github.com/modelcontextprotocol/servers/commit/1e12382d92dab81729be552134983b1cb9796ced) [@cliffhall](https://github.com/cliffhall) - `read_media_file` refuses a file over 3.5 MiB, and a `file://` resource read refuses one over 7 MiB, with an error that gives the size and the limit, instead of building a message larger than the 10 MiB many clients accept ([#6034](https://github.com/modelcontextprotocol/servers/issues/6034)).
+
 ## 2.6.0
 
 ### Minor Changes
