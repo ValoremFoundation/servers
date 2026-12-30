@@ -185,3 +185,4 @@ If you find MCP servers useful, please consider starring the repository and cont
 ---
 
 Managed by Anthropic, but built together with the community. The Model Context Protocol is open source and we encourage everyone to contribute their own servers and improvements!
+- [AdValorem Starknet](https://github.com/ValoremFoundation/advalorem-starknet-civic/tree/main/mcp) - Zero-dependency Python MCP server (13 tools, MIT) for Starknet Mainnet 2.00% STRK/BTC staking pools, live validator leaderboard, Hyperliquid funding scanner, AVNU Paymaster quotes, and Civic RWA vaults.
